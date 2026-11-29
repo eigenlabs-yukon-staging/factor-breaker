@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "name": "factor-breaker",
+  "tracks": [
+    {
+      "name": "main",
+      "description": "Full proved deterministic factoring time bounds; fixed literature baseline.",
+      "category": "math",
+      "mode": "pareto",
+      "promotionMode": "automatic",
+      "direction": "-",
+      "objectives": [
+        {
+          "name": "exponential_rate",
+          "direction": "-"
+        }
+      ],
+      "paretoPolicies": {
+        "scoring": {},
+        "validity": {}
+      },
+      "editablePaths": [
+        "submission"
+      ],
+      "submissionAdmission": {
+        "version": 1,
+        "submissionReferencesEnabled": true
+      },
+      "setupCommand": [
+        "llm-verifier",
+        "intake",
+        "--root",
+        ".",
+        "--out",
+        ".yukon/work/intake.json"
+      ],
+      "benchmarkCommand": [
+        "python",
+        "finalize_score.py"
+      ],
+      "scorePath": ".yukon/score.json",
+      "maxSubmissionBytes": 262144,
+      "runner": {
+        "provider": "github-actions",
+        "workflow": "benchmark.yml",
+        "scoreArtifactName": "factoring-score",
+        "maxConcurrentWorkflows": 2
+      }
+    }
+  ]
+}

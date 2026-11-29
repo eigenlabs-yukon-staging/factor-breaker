@@ -1,0 +1,11 @@
+{
+  "paper_url": "https://hexagonmath.org/pdf/2610.00600v1",
+  "paper_sha256": "e57f24481d2474a6f2c342d86312572f024710835ca583beb31e2bb1f9ceae40",
+  "registry_id": "PALOMAR-2026-10-28-000015",
+  "registry_version": 1,
+  "repository": "https://github.com/IsaacRudich/SubexponentialDeterministicFactoring",
+  "commit": "5f5ff8f3823fa8fef8ee02a6f29049db3c76a0ce",
+  "challenge_sha256": "c3adce9c7a04732442b615e69b3d33960ebc61dcacc5d281797c303d266ae12b",
+  "verifier_revision": "939a35dbb233c062ae514bd9abc62d3168eba1fc",
+  "verification": "Registry reports mechanical verification. Organizer inspected the pinned statement and hashes; no independent full Lean rebuild has been performed."
+}
