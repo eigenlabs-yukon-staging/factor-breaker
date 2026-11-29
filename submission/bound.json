@@ -1,9 +1,9 @@
 {
   "version": "factoring-bound-v1",
-  "kind": "baseline",
-  "expression": "2^{o(n)}",
+  "kind": "quantified",
+  "expression": "2^{O(n/\\log\\log n)}",
   "context": "One uniform finite-alphabet Mathlib TM2 machine computes Nat.minFac on every natural input; n = length(Computability.encodeNat N).",
-  "guarantee": "There exists one machine M such that for every integer k >= 1 there is an integer C_k >= 1 with T_M(n) <= C_k * 2^{floor(n/k)} for every n >= 0.",
-  "definitions": "T_M(n) is the worst-case step bound in the fixed TM2 model. The same M works for all k. Constants C_k do not depend on input N or length n.",
+  "guarantee": "There exists one uniform machine M and constants C>=1,n0 such that T_M(n)<=C*2^{C*n/log2(log2(n))} for every n>=n0.",
+  "definitions": "All logarithms are base two. Take n0>=4. Constants are independent of N and n.",
   "envelope": null
 }
