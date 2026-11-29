@@ -98,9 +98,12 @@ submission can use only string claims and carries no time result or score.
 
 The configured LLM verifies the entire original claim set under the atomic
 claims policy, including correctness, uniformity, all time accounting and
-any claimed comparison. Protected code validates the declaration, binds it
-to that exact accepted claim, reconstructs the immutable verifier dossier,
-and exports the full expression and its provenance. An LLM verdict is a
+any claimed comparison. The verdict reason of every accepted submission
+MUST quote the accepted full time bound exactly as declared in the
+expression field of bound.json, followed by its definitions, so that each
+accepted result records its full expression on the public board; a reason
+that omits or alters it is a reviewer defect. The numeric score is the tied
+zero projection and does not rank progress. An LLM verdict is a
 provisional scientific assessment, not formal certification. Failed or
 missing review evidence never publishes a successful score. Baseline
 replication is allowed and is used as a positive launch control; unsupported
