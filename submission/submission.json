@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "title": "Fixed baseline: deterministic factoring in 2^{o(n)}",
+  "title": "Deterministic factoring: O(2^(8000000*n/sqrt(log2 n)))",
   "claims": [
     {
-      "statement": "One uniform finite-alphabet Mathlib TM2 machine computes Nat.minFac on every natural input; n = length(Computability.encodeNat N). Full time expression: 2^{o(n)}. Quantified guarantee: There exists one machine M such that for every integer k >= 1 there is an integer C_k >= 1 with T_M(n) <= C_k * 2^{floor(n/k)} for every n >= 0. Definitions: T_M(n) is the worst-case step bound in the fixed TM2 model. The same M works for all k. Constants C_k do not depend on input N or length n. This same machine has limsup as n tends to infinity of log2(max(2,T_M(n)))/n equal to zero. It also has the coarse upper bound T_M(n)=O(2^n).",
+      "statement": "One uniform finite-alphabet Mathlib TM2 machine computes Nat.minFac on every natural input; n = length(Computability.encodeNat N). Full time expression: O(2^(8000000*n/sqrt(log2 n))). Quantified guarantee: There exist one such machine M and an integer n0 >= 2 such that T_M(n) <= 2^(8000000*n/sqrt(log2 n)) for every integer n >= n0. Definitions: The logarithm is base 2. T_M(n) denotes the step bound of M in the fixed TM2 model. The coefficient 8000000 is fixed and n0 is independent of n and N. The machine returns 2 and 1 on inputs 0 and 1. This same machine has limsup as n tends to infinity of log2(max(2,T_M(n)))/n equal to zero. It also has the coarse upper bound T_M(n)=O(2^n). Additionally, T_M(n)=O(E(n)), with E(n)=c*2^{sum_i a_i*n^{p_i}*(log2 n)^{q_i}}*n^b*(log2 n)^d and exact parameters {\"coefficient\":\"1\",\"exponent\":[{\"coefficient\":\"8000000\",\"logPower\":\"-1/2\",\"nPower\":\"1\"}],\"logPower\":\"0\",\"nPower\":\"0\"}. Here c is coefficient, a_i,p_i,q_i are the exponent terms, and b,d are nPower,logPower. All thresholds and constants are independent of n and N.",
       "score": {
         "numerator": "0",
         "denominator": "1"
